@@ -7,7 +7,7 @@ myYspeed=theShip.getYspeed();
 myPointDirection = theShip.getPointDirection();
 accelerate(1);
 }
-@Override
+
 public void show() {
   fill(255);
 ellipse((float)myCenterX,(float)myCenterY,10,10);
